@@ -12,7 +12,7 @@ Initial public version:
 ### What it is
 I was looking for some examples of using the Imgur API with Windows Store apps and saw a lot of examples that hadn't been updated to make use of async and modern deserialization support.  I wanted to help out (and help my own side project) and build a fast API client that would work great in Windows Store and Windows Phone apps. 
 
-### Attributions for Help
+### Attributions
 Makes use of the JSON.Net library
 
 Copyright (c) 2007 James Newton-King
