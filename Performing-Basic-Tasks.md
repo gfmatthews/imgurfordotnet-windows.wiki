@@ -11,23 +11,24 @@ You can retrieve the list of images by hitting `list.Images` in this example.  I
 ## Uploading an Image From a File
 Slightly harder, but still easy:
 ```
-        public async Task<Boolean> UploadObjectAsync()
-        {
-            IBuffer filebuffer = await Windows.Storage.FileIO.ReadBufferAsync(FileBackingForPhoto);
-            DataReader reader = DataReader.FromBuffer(filebuffer);
-            Byte[] imageBytes = new Byte[filebuffer.Length];
+    public async Task<Boolean> UploadObjectAsync()
+    {
+        IBuffer filebuffer = await Windows.Storage.FileIO.ReadBufferAsync(FileBackingForPhoto);
+        DataReader reader = DataReader.FromBuffer(filebuffer);
+        Byte[] imageBytes = new Byte[filebuffer.Length];
 
-            reader.ReadBytes(imageBytes);
+        reader.ReadBytes(imageBytes);
 
-            _uploadedImage = await ImgurApiSource.Instance.PostImageAnonymousAsync(imageBytes,
-                                                                  ImageTitle == null ? String.Empty : ImageTitle,
-                                                                  ImageDescription == null ? String.Empty : ImageDescription);
+        _uploadedImage = await ImgurApiSource.Instance.PostImageAnonymousAsync(imageBytes,
+                                           ImageTitle == null ? String.Empty : ImageTitle,
+                               ImageDescription == null ? String.Empty : ImageDescription);
 
-            // Update the properties that we don't get back from the returned image
-            _uploadedImage.Title = ImageTitle == null ? null : ImageTitle;
-            _uploadedImage.Description = ImageDescription == null ? null : ImageDescription;
+        // Update the properties that we don't get back from the returned image
+        _uploadedImage.Title = ImageTitle == null ? null : ImageTitle;
+        _uploadedImage.Description = ImageDescription == null ? null : ImageDescription;
 
-        }
+    }
+
 ```
 
 ## Posting an Image by URL
