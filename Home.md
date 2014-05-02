@@ -1,7 +1,7 @@
 # ImgShare
 _A fast, asynchronous Imgur client for .net and Windows Store apps_
-Built with love by @geomat.
-**MIT License**
+
+_Built with love by @geomat._
 
 ## V 0.2.0
 Initial public version:
