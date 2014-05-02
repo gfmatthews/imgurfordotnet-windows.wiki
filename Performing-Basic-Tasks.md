@@ -22,11 +22,6 @@ Slightly harder, but still easy:
         _uploadedImage = await ImgurApiSource.Instance.PostImageAnonymousAsync(imageBytes,
                                            ImageTitle == null ? String.Empty : ImageTitle,
                                ImageDescription == null ? String.Empty : ImageDescription);
-
-        // Update the properties that we don't get back from the returned image
-        _uploadedImage.Title = ImageTitle == null ? null : ImageTitle;
-        _uploadedImage.Description = ImageDescription == null ? null : ImageDescription;
-
     }
 
 ```
