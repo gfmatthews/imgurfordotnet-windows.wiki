@@ -3,7 +3,10 @@ _A fast, asynchronous Imgur client for .net apps_
 
 _Built with love by @geomat._
 
-## V 0.3.5
+## V 0.3.6
+0.3.6:
+* API Signature updates for Gallery endpoints (search and details) to fix small naming issue.
+
 0.3.5:
 * Updates to all API signatures for more consistency, better alignment with the actual ImgurAPI
 * Lots of refactoring to make the code more readable. (not that most people will ever care)
