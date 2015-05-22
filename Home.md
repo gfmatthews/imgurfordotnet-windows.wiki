@@ -4,8 +4,9 @@ _A fast, asynchronous Imgur client for .net and Windows Store apps_
 _Built with love by @geomat._
 
 ## V 0.3.5
-0.3.0:
+0.3.5:
 * Updates to all API signatures for more consistency, better alignment with the actual ImgurAPI
+* Lots of refactoring to make the code more readable. (not that most people will ever care)
 
 0.3.0:
 * Now supports searching the gallery and updating image information
