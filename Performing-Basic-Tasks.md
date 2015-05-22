@@ -1,12 +1,12 @@
 # Performing Basic Tasks
 
 ## Getting Images out of the Main Gallery
-`ImgurGalleryImageList list = await ImgurApiSource.Instance.GetMainGalleryImagesAsync(_sectionType, MainGallerySort.viral, currentPage);`
+`ImgurGalleryImageList list = await ImgurApiSource.Instance.GalleryDetailsAsync(_sectionType, MainGallerySort.viral, currentPage);`
 
 You can retrieve the list of images by hitting `list.Images` in this example.  It will return an `IEnumberable `with the images in tow.
 
 ## Fetching Image Details
-`ImgurImage imageFilledInWithDetails = await ImgurApiSource.Instance.GetImageDetailsAsync(i.ID);`
+`ImgurImage imageFilledInWithDetails = await ImgurApiSource.Instance.ImageDetailsAsync(i.ID);`
 
 ## Uploading an Image From a File
 Slightly harder, but still easy:
@@ -19,7 +19,7 @@ Slightly harder, but still easy:
 
         reader.ReadBytes(imageBytes);
 
-        _uploadedImage = await ImgurApiSource.Instance.PostImageAnonymousAsync(imageBytes,
+        _uploadedImage = await ImgurApiSource.Instance.ImageUploadAsync(imageBytes,
                                            ImageTitle == null ? String.Empty : ImageTitle,
                                ImageDescription == null ? String.Empty : ImageDescription);
     }
@@ -27,4 +27,4 @@ Slightly harder, but still easy:
 ```
 
 ## Posting an Image by URL
-`ImgurImage test = ImgurApiSource.Instance.PostImageAnonymousAsync(TestImage, "Hello", "DescriptionTest")`
+`ImgurImage test = ImgurApiSource.Instance.ImageUploadAsync(TestImage, "Hello", "DescriptionTest")`
