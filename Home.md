@@ -7,7 +7,7 @@ _Built with love by @geomat._
 0.3.0:
 * Now supports searching the gallery and updating image information
 * Minor fixes to make it easier to use the paid endpoints (set the useType property just like you set ClientID)
-* Renaming package to ImgShare.APISource.  This means that you'll need to update to this new name in NuGet.  Some pain, all gain.
+* Renaming package to ImgShare.APISource.  **This means that you'll need to update to this new name in NuGet.  Some pain, all gain.**
 
 0.2.0:
 * Basic gallery operations
