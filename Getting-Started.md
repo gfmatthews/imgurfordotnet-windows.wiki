@@ -23,6 +23,7 @@ In your Windows Store app, open app.xaml.cs.  Add some code to App() - this code
         {
             ImgurApiSource.Instance.ClientID = <YOUR ID>;
             ImgurApiSource.Instance.ClientSecret = <YOUR SECRET>;
+            ImgurApiSource.Instance.UseType = ImgurEndpointUseType.free;
         }
 ```
 
