@@ -3,7 +3,10 @@ _A fast, asynchronous Imgur client for .net and Windows Store apps_
 
 _Built with love by @geomat._
 
-## V 0.3.0
+## V 0.3.5
+0.3.0:
+* Updates to all API signatures for more consistency, better alignment with the actual ImgurAPI
+
 0.3.0:
 * Now supports searching the gallery and updating image information
 * Minor fixes to make it easier to use the paid endpoints (set the useType property just like you set ClientID)
